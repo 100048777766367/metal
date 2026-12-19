@@ -1,7 +1,7 @@
 {
-    "generation_epoch": 146,
-    "last_t": 1797658973,
+    "generation_epoch": 147,
+    "last_t": 1797691050,
     "total_accumulated": 3313,
     "threshold_met": false,
-    "quantum_cid": "faee4331457bd58981df310c70b8e2d4daf1ffca18b20eaf4bf62fe3bc9ed14f4a0b26baa5f9e6d671a484ac9daee89c82352a1adfc29d3839791e132ed72aa7"
+    "quantum_cid": "fc59313b607d67a2db522c164ec98287c46d00342b951cea88f31e1a128fbd2c2f2e54c38666c1cde76569115ca6d3f0c4490dadb9f9389295f6ddcecb8b1463"
 }
