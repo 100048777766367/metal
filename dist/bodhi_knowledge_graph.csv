@@ -20,7 +20,6 @@ clean,runs_workflow,Clean Lifecycle,0.99,atlas_live_topology,https://github.com/
 cochlea,belongs_to_sub_ecosystem,P5_SENSORY_SWARM_CORE,1.0,atlas_live_topology,https://github.com/100048777766367/cochlea
 cochlea,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/cochlea
 cochlea,implements_contract,bodhi.audio.v1,1.0,atlas_live_topology,https://github.com/100048777766367/cochlea
-cochlea,runs_workflow,Vòng Đời Ốc Tai Sinh Học (Cochlea HA),0.99,atlas_live_topology,https://github.com/100048777766367/cochlea
 console,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/console
 console,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/console
 console,implements_contract,bodhi.console.v2,1.0,atlas_live_topology,https://github.com/100048777766367/console
@@ -55,6 +54,7 @@ genome,implements_contract,bodhi.genome.v1,1.0,atlas_live_topology,https://githu
 genome,runs_workflow,Unified Prodigy Genome Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/genome
 golem,belongs_to_sub_ecosystem,P3_INDUSTRIAL_PIPELINE,1.0,atlas_live_topology,https://github.com/100048777766367/golem
 golem,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/golem
+golem,implements_contract,bodhi.contract.v1,1.0,atlas_live_topology,https://github.com/100048777766367/golem
 golem,runs_workflow,Golem Autonomous Action Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/golem
 homeostasis,belongs_to_sub_ecosystem,P1_CONSTITUTION_CONTROL,1.0,atlas_live_topology,https://github.com/100048777766367/homeostasis
 homeostasis,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/homeostasis
@@ -207,6 +207,7 @@ release,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,htt
 release,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/release
 retina,belongs_to_sub_ecosystem,P5_SENSORY_SWARM_CORE,1.0,atlas_live_topology,https://github.com/100048777766367/retina
 retina,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/retina
+retina,runs_workflow,Vòng Đời Mắt Diều Hâu (Retina HA),0.99,atlas_live_topology,https://github.com/100048777766367/retina
 retina-evolved,belongs_to_sub_ecosystem,P5_SENSORY_SWARM_CORE,1.0,atlas_live_topology,https://github.com/100048777766367/retina-evolved
 retina-evolved,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/retina-evolved
 retina-evolved,implements_contract,bodhi.retina-evolved.v1,1.0,atlas_live_topology,https://github.com/100048777766367/retina-evolved
@@ -457,6 +458,8 @@ Knowledge graph,defined_as,"In knowledge representation and reasoning, a knowled
 Knowledge graph,is_a,Type of knowledge base,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Knowledge_graph
 Merkle tree,is_a,Type of data structure,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Merkle_tree
 Neo4j,is_a,Graph database implemented in Java,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Neo4j
+PubChem,defined_as,PubChem is a database of chemicals and their activities against biological assays,0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/PubChem
+PubChem,is_a,Chemical information database,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/PubChem
 Python (programming language),is_a,General-purpose programming language,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Python_(programming_language)
 Quantization (signal processing),defined_as,"In mathematics and digital signal processing, quantization is the process of mapping input values from a large set to output values in a (countable) smaller set, often with a finite number of elements",0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Quantization_(signal_processing)
 Quantization (signal processing),is_a,Process of mapping a continuous set to a countable set,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Quantization_(signal_processing)

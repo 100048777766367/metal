@@ -19,7 +19,6 @@
 {"subject": "cochlea", "predicate": "belongs_to_sub_ecosystem", "object": "P5_SENSORY_SWARM_CORE", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/cochlea"}
 {"subject": "cochlea", "predicate": "execution_mode", "object": "scheduled", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/cochlea"}
 {"subject": "cochlea", "predicate": "implements_contract", "object": "bodhi.audio.v1", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/cochlea"}
-{"subject": "cochlea", "predicate": "runs_workflow", "object": "Vòng Đời Ốc Tai Sinh Học (Cochlea HA)", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/cochlea"}
 {"subject": "console", "predicate": "belongs_to_sub_ecosystem", "object": "P2_SOFTWARE_FACTORY", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/console"}
 {"subject": "console", "predicate": "execution_mode", "object": "on_demand", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/console"}
 {"subject": "console", "predicate": "implements_contract", "object": "bodhi.console.v2", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/console"}
@@ -54,6 +53,7 @@
 {"subject": "genome", "predicate": "runs_workflow", "object": "Unified Prodigy Genome Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/genome"}
 {"subject": "golem", "predicate": "belongs_to_sub_ecosystem", "object": "P3_INDUSTRIAL_PIPELINE", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/golem"}
 {"subject": "golem", "predicate": "execution_mode", "object": "scheduled", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/golem"}
+{"subject": "golem", "predicate": "implements_contract", "object": "bodhi.contract.v1", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/golem"}
 {"subject": "golem", "predicate": "runs_workflow", "object": "Golem Autonomous Action Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/golem"}
 {"subject": "homeostasis", "predicate": "belongs_to_sub_ecosystem", "object": "P1_CONSTITUTION_CONTROL", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/homeostasis"}
 {"subject": "homeostasis", "predicate": "execution_mode", "object": "scheduled", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/homeostasis"}
@@ -206,6 +206,7 @@
 {"subject": "release", "predicate": "execution_mode", "object": "on_demand", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/release"}
 {"subject": "retina", "predicate": "belongs_to_sub_ecosystem", "object": "P5_SENSORY_SWARM_CORE", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/retina"}
 {"subject": "retina", "predicate": "execution_mode", "object": "scheduled", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/retina"}
+{"subject": "retina", "predicate": "runs_workflow", "object": "Vòng Đời Mắt Diều Hâu (Retina HA)", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/retina"}
 {"subject": "retina-evolved", "predicate": "belongs_to_sub_ecosystem", "object": "P5_SENSORY_SWARM_CORE", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/retina-evolved"}
 {"subject": "retina-evolved", "predicate": "execution_mode", "object": "scheduled", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/retina-evolved"}
 {"subject": "retina-evolved", "predicate": "implements_contract", "object": "bodhi.retina-evolved.v1", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/retina-evolved"}
@@ -456,6 +457,8 @@
 {"subject": "Knowledge graph", "predicate": "is_a", "object": "Type of knowledge base", "confidence": 0.99, "source": "wikipedia_rest_api", "provenance_url": "https://en.wikipedia.org/wiki/Knowledge_graph"}
 {"subject": "Merkle tree", "predicate": "is_a", "object": "Type of data structure", "confidence": 0.99, "source": "wikipedia_rest_api", "provenance_url": "https://en.wikipedia.org/wiki/Merkle_tree"}
 {"subject": "Neo4j", "predicate": "is_a", "object": "Graph database implemented in Java", "confidence": 0.99, "source": "wikipedia_rest_api", "provenance_url": "https://en.wikipedia.org/wiki/Neo4j"}
+{"subject": "PubChem", "predicate": "defined_as", "object": "PubChem is a database of chemicals and their activities against biological assays", "confidence": 0.98, "source": "wikipedia_rest_api", "provenance_url": "https://en.wikipedia.org/wiki/PubChem"}
+{"subject": "PubChem", "predicate": "is_a", "object": "Chemical information database", "confidence": 0.99, "source": "wikipedia_rest_api", "provenance_url": "https://en.wikipedia.org/wiki/PubChem"}
 {"subject": "Python (programming language)", "predicate": "is_a", "object": "General-purpose programming language", "confidence": 0.99, "source": "wikipedia_rest_api", "provenance_url": "https://en.wikipedia.org/wiki/Python_(programming_language)"}
 {"subject": "Quantization (signal processing)", "predicate": "defined_as", "object": "In mathematics and digital signal processing, quantization is the process of mapping input values from a large set to output values in a (countable) smaller set, often with a finite number of elements", "confidence": 0.98, "source": "wikipedia_rest_api", "provenance_url": "https://en.wikipedia.org/wiki/Quantization_(signal_processing)"}
 {"subject": "Quantization (signal processing)", "predicate": "is_a", "object": "Process of mapping a continuous set to a countable set", "confidence": 0.99, "source": "wikipedia_rest_api", "provenance_url": "https://en.wikipedia.org/wiki/Quantization_(signal_processing)"}
