@@ -1,4 +1,4 @@
-name: Metal Industrial Commercial Foundry Lifecycle
+name: Metal Real GraphRAG & SFT Foundry Lifecycle
 
 on:
   push:
@@ -10,46 +10,49 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: metal-real-foundry-sync
+  cancel-in-progress: false
+
 jobs:
   run-metal-foundry:
     runs-on: ubuntu-latest
     steps:
-      # 1. KÉO CODE BẰNG LINUX SHELL GỐC
       - name: Kéo mã nguồn Metal
-        run: |
-          git clone --depth 1 https://github.com/${{ github.repository }}.git .
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
 
-      # 2. HẠ TẦNG CI/CD MỚI NHẤT: SETUP-PYTHON V7 & PYTHON 3.14
-      - name: Thiết lập môi trường Python 3.14
+      - name: Thiết lập Python 3.14
         uses: actions/setup-python@v7
         with:
           python-version: '3.14'
 
-      # 3. VẬN HÀNH ĐỐC CÔNG METAL KIỂM SOÁT NGƯỠNG 10.000
-      - name: Vận hành Lò Đúc Kim Loại
+      - name: Chạy Lò Đúc Dữ Liệu Thực (0% Padding) & Xuất 7 Thành Phẩm
         env:
           REPO_OWNER: ${{ github.repository_owner }}
-        run: python kernel.py
+        run: python -B kernel.py
 
-      # 4. LƯU BỂ TÍCH LŨY VÀ THÀNH PHẨM LÊN GITHUB
-      - name: Lưu vết xuất xưởng thương phẩm vào Git
+      - name: Chạy Kiểm Định Thực Nghiệm (5 Cổng Falsification + CLI Smoke Test)
+        run: |
+          python -B benchmark_falsification.py
+          python -B symbolic_engine.py stats
+          python -B symbolic_engine.py verify "Vanillin" "has_formula" "C8H8O3"
+
+      - name: Lưu 7 Thành Phẩm Thực Lên Git
         run: |
           git config --global user.name "Metal-Foundry-Bot"
           git config --global user.email "bot@metal.foundry"
-          
           git remote set-url origin https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
-          
           TARGET_BRANCH=$(git rev-parse --abbrev-ref HEAD)
           [ "$TARGET_BRANCH" = "HEAD" ] || [ -z "$TARGET_BRANCH" ] && TARGET_BRANCH="main"
-
           git fetch origin "$TARGET_BRANCH"
           git reset origin/"$TARGET_BRANCH"
-          
-          git add -A
-          
+          git rm -r --cached --ignore-unmatch foundry_pack/__pycache__ refinery_gate/__pycache__ dist/Bodhi_Metal_GraphRAG_10K_Commercial.zip dist/quickstart_llamaindex.py 2>/dev/null || true
+          git add dist/ synapses/state.json synapse_forward.json README.md 2>/dev/null || true
           if ! git diff --staged --quiet; then
-            git commit -m "💎 [Metal Foundry] Tích lũy quặng chuẩn quốc tế & Đúc thành phẩm 10K+ [skip ci]"
-            git push origin "$TARGET_BRANCH"
+            git commit -m "🪙 [Metal v2.0] Xuất 7 thành phẩm GraphRAG & SFT thực (0% padding giả) [skip ci]"
+            git push origin "HEAD:$TARGET_BRANCH"
           else
-            echo "Lò đúc tĩnh lặng, đang duy trì bể tích lũy."
+            echo "Không có biến đổi mới."
           fi
