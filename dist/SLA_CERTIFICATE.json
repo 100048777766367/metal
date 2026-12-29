@@ -1,27 +1,27 @@
 {
   "schema": "bodhi.metal.sla.v2",
-  "epoch": 178,
-  "generated_utc": "2026-12-29 00:30 UTC",
+  "epoch": 179,
+  "generated_utc": "2026-12-29 03:12 UTC",
   "zero_synthetic_padding_verified": true,
   "zero_pii_verified": true,
   "empirical_benchmark": {
     "benchmark_status": "ALL_5_EMPIRICAL_GATES_PASSED",
     "graph_stats": {
-      "total_triplets": 438,
-      "unique_entities": 436,
+      "total_triplets": 470,
+      "unique_entities": 465,
       "unique_predicates": 27,
       "synthetic_padded_triplets": 0,
       "synthetic_padding_ratio": 0.0,
       "sources": {
-        "atlas_live_topology": 269,
+        "atlas_live_topology": 300,
         "bodhi_constitution": 14,
         "pubchem_pug_rest_live": 72,
         "storage_naming_registry": 61,
-        "wikipedia_rest_api": 22
+        "wikipedia_rest_api": 23
       }
     },
     "sft_validation": {
-      "total_sft_examples": 453,
+      "total_sft_examples": 485,
       "abstention_examples": 15,
       "median_answer_chars": 175,
       "all_6_sft_gates_passed": true
@@ -33,15 +33,15 @@
       "hallucination_rate_pct": 0.0
     },
     "latency_ms": {
-      "p50": 0.016,
-      "p99": 0.02
+      "p50": 0.026,
+      "p99": 0.035
     }
   },
   "artifact_sha256": {
-    "bodhi_knowledge_graph.jsonl": "8f1a002fe0044fafaa7c703241a2dec3faaa8a1501b9b7a7d33e2effb767661b",
-    "bodhi_knowledge_graph.csv": "85da476bcbde920a5910f4e3fd74dd11b8f93472a9724cbdfa88d1e91e22d958",
-    "neo4j_import.cypher": "aeb60fe308eb0dea40da69c35abbf5a2aedb435d08426c2d783a42920808b1f8",
-    "train_sft.jsonl": "26aa410c9b937d67ce997ab9dcff305dd0c58c786d0dd4a99c18adf6d7d9453e",
-    "DATA_DICTIONARY.md": "dc9970f357da4836b08508d967ac8989791170ab9fb4df3564676a81b9aeb884"
+    "bodhi_knowledge_graph.jsonl": "f6253a1bd1bac1b7bd5cdcb422bfbcce03dc2fd4229683b79437d6fa8ce2bf2e",
+    "bodhi_knowledge_graph.csv": "93adf52ac5f40976865d520256577efec42dea14ab916fdb21031441de0ff3b9",
+    "neo4j_import.cypher": "393bc189f8ad810186e23864ca70d862f5b65fec587845328d320ad23552d61f",
+    "train_sft.jsonl": "6b6e7801f6284e26511ab220e1ab815e7bfa265c31c7fef0263e355707772a65",
+    "DATA_DICTIONARY.md": "97f1d1bc5fd6bfa96309a59c7b2460428d7ba3db50c2b142e2a53b022035824e"
   }
 }

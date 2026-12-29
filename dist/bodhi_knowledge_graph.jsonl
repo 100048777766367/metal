@@ -14,8 +14,11 @@
 {"subject": "choice", "predicate": "execution_mode", "object": "on_demand", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/choice"}
 {"subject": "clean", "predicate": "belongs_to_sub_ecosystem", "object": "P2_SOFTWARE_FACTORY", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/clean"}
 {"subject": "clean", "predicate": "execution_mode", "object": "on_demand", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/clean"}
+{"subject": "clean", "predicate": "implements_contract", "object": "bodhi.clean.v2", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/clean"}
+{"subject": "clean", "predicate": "runs_workflow", "object": "Clean Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/clean"}
 {"subject": "cochlea", "predicate": "belongs_to_sub_ecosystem", "object": "P5_SENSORY_SWARM_CORE", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/cochlea"}
 {"subject": "cochlea", "predicate": "execution_mode", "object": "scheduled", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/cochlea"}
+{"subject": "cochlea", "predicate": "implements_contract", "object": "bodhi.audio.v1", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/cochlea"}
 {"subject": "cochlea", "predicate": "runs_workflow", "object": "Vòng Đời Ốc Tai Sinh Học (Cochlea HA)", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/cochlea"}
 {"subject": "console", "predicate": "belongs_to_sub_ecosystem", "object": "P2_SOFTWARE_FACTORY", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/console"}
 {"subject": "console", "predicate": "execution_mode", "object": "on_demand", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/console"}
@@ -32,6 +35,7 @@
 {"subject": "cover", "predicate": "execution_mode", "object": "on_demand", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/cover"}
 {"subject": "distill", "predicate": "belongs_to_sub_ecosystem", "object": "P3_INDUSTRIAL_PIPELINE", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/distill"}
 {"subject": "distill", "predicate": "execution_mode", "object": "scheduled", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/distill"}
+{"subject": "distill", "predicate": "implements_contract", "object": "bodhi.contract.v1", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/distill"}
 {"subject": "distill", "predicate": "runs_workflow", "object": "One-Shot Genesis Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/distill"}
 {"subject": "distill-01", "predicate": "belongs_to_sub_ecosystem", "object": "P3_INDUSTRIAL_PIPELINE", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/distill-01"}
 {"subject": "distill-01", "predicate": "execution_mode", "object": "scheduled", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/distill-01"}
@@ -46,23 +50,28 @@
 {"subject": "forge", "predicate": "runs_workflow", "object": "Forge Compute Foundry Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/forge"}
 {"subject": "genome", "predicate": "belongs_to_sub_ecosystem", "object": "P1_CONSTITUTION_CONTROL", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/genome"}
 {"subject": "genome", "predicate": "execution_mode", "object": "scheduled", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/genome"}
+{"subject": "genome", "predicate": "implements_contract", "object": "bodhi.genome.v1", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/genome"}
 {"subject": "genome", "predicate": "runs_workflow", "object": "Unified Prodigy Genome Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/genome"}
 {"subject": "golem", "predicate": "belongs_to_sub_ecosystem", "object": "P3_INDUSTRIAL_PIPELINE", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/golem"}
 {"subject": "golem", "predicate": "execution_mode", "object": "scheduled", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/golem"}
+{"subject": "golem", "predicate": "implements_contract", "object": "bodhi.contract.v1", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/golem"}
 {"subject": "golem", "predicate": "runs_workflow", "object": "Golem Autonomous Action Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/golem"}
 {"subject": "homeostasis", "predicate": "belongs_to_sub_ecosystem", "object": "P1_CONSTITUTION_CONTROL", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/homeostasis"}
 {"subject": "homeostasis", "predicate": "execution_mode", "object": "scheduled", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/homeostasis"}
-{"subject": "homeostasis", "predicate": "implements_contract", "object": "bodhi.contract.v1", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/homeostasis"}
+{"subject": "homeostasis", "predicate": "implements_contract", "object": "bodhi.homeostasis.v2", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/homeostasis"}
 {"subject": "homeostasis", "predicate": "runs_workflow", "object": "Homeostasis Sovereign Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/homeostasis"}
 {"subject": "investigation", "predicate": "belongs_to_sub_ecosystem", "object": "P2_SOFTWARE_FACTORY", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/investigation"}
 {"subject": "investigation", "predicate": "execution_mode", "object": "on_demand", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/investigation"}
 {"subject": "manifest", "predicate": "belongs_to_sub_ecosystem", "object": "P2_SOFTWARE_FACTORY", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/manifest"}
 {"subject": "manifest", "predicate": "execution_mode", "object": "on_demand", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/manifest"}
+{"subject": "manifest", "predicate": "implements_contract", "object": "bodhi.manifest.v2", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/manifest"}
+{"subject": "manifest", "predicate": "runs_workflow", "object": "Manifest Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/manifest"}
 {"subject": "medicine", "predicate": "belongs_to_sub_ecosystem", "object": "P2_SOFTWARE_FACTORY", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/medicine"}
 {"subject": "medicine", "predicate": "execution_mode", "object": "on_demand", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/medicine"}
 {"subject": "metal", "predicate": "belongs_to_sub_ecosystem", "object": "P1_CONSTITUTION_CONTROL", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/metal"}
 {"subject": "metal", "predicate": "execution_mode", "object": "scheduled", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/metal"}
-{"subject": "metal", "predicate": "runs_workflow", "object": "Metal Industrial Commercial Foundry Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/metal"}
+{"subject": "metal", "predicate": "implements_contract", "object": "bodhi.metal.v2", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/metal"}
+{"subject": "metal", "predicate": "runs_workflow", "object": "Metal Real GraphRAG & SFT Foundry Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/metal"}
 {"subject": "monad", "predicate": "belongs_to_sub_ecosystem", "object": "P5_SENSORY_SWARM_CORE", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/monad"}
 {"subject": "monad", "predicate": "execution_mode", "object": "scheduled", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/monad"}
 {"subject": "monad", "predicate": "runs_workflow", "object": "Monad Multi-Tentacle Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/monad"}
@@ -81,6 +90,7 @@
 {"subject": "motor", "predicate": "runs_workflow", "object": "Vòng Đời Cơ Bắp Vận Động (Motor HA)", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/motor"}
 {"subject": "neuron", "predicate": "belongs_to_sub_ecosystem", "object": "P5_SENSORY_SWARM_CORE", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/neuron"}
 {"subject": "neuron", "predicate": "execution_mode", "object": "scheduled", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/neuron"}
+{"subject": "neuron", "predicate": "implements_contract", "object": "bodhi.contract.v1", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/neuron"}
 {"subject": "neuron", "predicate": "runs_workflow", "object": "Neuron Sovereign Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/neuron"}
 {"subject": "nexus", "predicate": "belongs_to_sub_ecosystem", "object": "P4_NEXUS_CONSTELLATION", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/nexus"}
 {"subject": "nexus", "predicate": "execution_mode", "object": "scheduled", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/nexus"}
@@ -88,9 +98,11 @@
 {"subject": "nexus", "predicate": "runs_workflow", "object": "Nexus Omni-Convergence Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/nexus"}
 {"subject": "nexus-01", "predicate": "belongs_to_sub_ecosystem", "object": "P4_NEXUS_CONSTELLATION", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/nexus-01"}
 {"subject": "nexus-01", "predicate": "execution_mode", "object": "scheduled", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/nexus-01"}
+{"subject": "nexus-01", "predicate": "implements_contract", "object": "bodhi.nexus.v2", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/nexus-01"}
 {"subject": "nexus-01", "predicate": "runs_workflow", "object": "Nexus-01 Decomposed Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/nexus-01"}
 {"subject": "nexus-02", "predicate": "belongs_to_sub_ecosystem", "object": "P4_NEXUS_CONSTELLATION", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/nexus-02"}
 {"subject": "nexus-02", "predicate": "execution_mode", "object": "scheduled", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/nexus-02"}
+{"subject": "nexus-02", "predicate": "implements_contract", "object": "bodhi.nexus.v3", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/nexus-02"}
 {"subject": "nexus-02", "predicate": "runs_workflow", "object": "Nexus-02 Immune Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/nexus-02"}
 {"subject": "nexus-03", "predicate": "belongs_to_sub_ecosystem", "object": "P4_NEXUS_CONSTELLATION", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/nexus-03"}
 {"subject": "nexus-03", "predicate": "execution_mode", "object": "scheduled", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/nexus-03"}
@@ -102,6 +114,7 @@
 {"subject": "nexus-04", "predicate": "runs_workflow", "object": "Nexus-04 Fractal Mitosis Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/nexus-04"}
 {"subject": "nexus-05", "predicate": "belongs_to_sub_ecosystem", "object": "P4_NEXUS_CONSTELLATION", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/nexus-05"}
 {"subject": "nexus-05", "predicate": "execution_mode", "object": "scheduled", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/nexus-05"}
+{"subject": "nexus-05", "predicate": "implements_contract", "object": "bodhi.nexus.v5", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/nexus-05"}
 {"subject": "nexus-05", "predicate": "runs_workflow", "object": "Nexus-05 Omni-Transmuter Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/nexus-05"}
 {"subject": "nexus-06", "predicate": "belongs_to_sub_ecosystem", "object": "P4_NEXUS_CONSTELLATION", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/nexus-06"}
 {"subject": "nexus-06", "predicate": "execution_mode", "object": "scheduled", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/nexus-06"}
@@ -160,6 +173,8 @@
 {"subject": "on", "predicate": "execution_mode", "object": "on_demand", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/on"}
 {"subject": "open", "predicate": "belongs_to_sub_ecosystem", "object": "P2_SOFTWARE_FACTORY", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/open"}
 {"subject": "open", "predicate": "execution_mode", "object": "on_demand", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/open"}
+{"subject": "open", "predicate": "implements_contract", "object": "bodhi.open.v2", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/open"}
+{"subject": "open", "predicate": "runs_workflow", "object": "Open Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/open"}
 {"subject": "open-code", "predicate": "belongs_to_sub_ecosystem", "object": "P2_SOFTWARE_FACTORY", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/open-code"}
 {"subject": "open-code", "predicate": "execution_mode", "object": "on_demand", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/open-code"}
 {"subject": "open-dir", "predicate": "belongs_to_sub_ecosystem", "object": "P2_SOFTWARE_FACTORY", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/open-dir"}
@@ -174,14 +189,19 @@
 {"subject": "oracle", "predicate": "runs_workflow", "object": "Oracle Ground-Truth Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/oracle"}
 {"subject": "pilot", "predicate": "belongs_to_sub_ecosystem", "object": "P2_SOFTWARE_FACTORY", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/pilot"}
 {"subject": "pilot", "predicate": "execution_mode", "object": "on_demand", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/pilot"}
+{"subject": "pilot", "predicate": "implements_contract", "object": "bodhi.pilot.v2", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/pilot"}
+{"subject": "pilot", "predicate": "runs_workflow", "object": "Pilot Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/pilot"}
 {"subject": "quarantine", "predicate": "belongs_to_sub_ecosystem", "object": "P2_SOFTWARE_FACTORY", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/quarantine"}
 {"subject": "quarantine", "predicate": "execution_mode", "object": "on_demand", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/quarantine"}
+{"subject": "quarantine", "predicate": "implements_contract", "object": "bodhi.quarantine.v2", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/quarantine"}
+{"subject": "quarantine", "predicate": "runs_workflow", "object": "Quarantine Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/quarantine"}
 {"subject": "refinery", "predicate": "belongs_to_sub_ecosystem", "object": "P3_INDUSTRIAL_PIPELINE", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/refinery"}
 {"subject": "refinery", "predicate": "execution_mode", "object": "scheduled", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/refinery"}
 {"subject": "refinery", "predicate": "implements_contract", "object": "bodhi.refinery.q1", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/refinery"}
 {"subject": "refinery", "predicate": "runs_workflow", "object": "Independent Refinery Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/refinery"}
 {"subject": "refinery-01", "predicate": "belongs_to_sub_ecosystem", "object": "P3_INDUSTRIAL_PIPELINE", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/refinery-01"}
 {"subject": "refinery-01", "predicate": "execution_mode", "object": "scheduled", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/refinery-01"}
+{"subject": "refinery-01", "predicate": "implements_contract", "object": "bodhi.refinery.q1", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/refinery-01"}
 {"subject": "refinery-01", "predicate": "runs_workflow", "object": "Refinery-01 Independent Cleanroom Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/refinery-01"}
 {"subject": "release", "predicate": "belongs_to_sub_ecosystem", "object": "P2_SOFTWARE_FACTORY", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/release"}
 {"subject": "release", "predicate": "execution_mode", "object": "on_demand", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/release"}
@@ -194,10 +214,14 @@
 {"subject": "retina-evolved", "predicate": "runs_workflow", "object": "retina-evolved Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/retina-evolved"}
 {"subject": "review", "predicate": "belongs_to_sub_ecosystem", "object": "P2_SOFTWARE_FACTORY", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/review"}
 {"subject": "review", "predicate": "execution_mode", "object": "on_demand", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/review"}
+{"subject": "review", "predicate": "implements_contract", "object": "bodhi.review.v2", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/review"}
+{"subject": "review", "predicate": "runs_workflow", "object": "Review Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/review"}
 {"subject": "rollback", "predicate": "belongs_to_sub_ecosystem", "object": "P2_SOFTWARE_FACTORY", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/rollback"}
 {"subject": "rollback", "predicate": "execution_mode", "object": "on_demand", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/rollback"}
 {"subject": "seal", "predicate": "belongs_to_sub_ecosystem", "object": "P2_SOFTWARE_FACTORY", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/seal"}
 {"subject": "seal", "predicate": "execution_mode", "object": "on_demand", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/seal"}
+{"subject": "seal", "predicate": "implements_contract", "object": "bodhi.seal.v2", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/seal"}
+{"subject": "seal", "predicate": "runs_workflow", "object": "Seal Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/seal"}
 {"subject": "seed", "predicate": "belongs_to_sub_ecosystem", "object": "P5_SENSORY_SWARM_CORE", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/seed"}
 {"subject": "seed", "predicate": "execution_mode", "object": "scheduled", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/seed"}
 {"subject": "seed", "predicate": "implements_contract", "object": "bodhi.seed.v1", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/seed"}
@@ -216,6 +240,7 @@
 {"subject": "seed-bodhi", "predicate": "runs_workflow", "object": "Seed-Bodhi Wisdom Invariant Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/seed-bodhi"}
 {"subject": "seed-bodhi-02", "predicate": "belongs_to_sub_ecosystem", "object": "P5_SENSORY_SWARM_CORE", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/seed-bodhi-02"}
 {"subject": "seed-bodhi-02", "predicate": "execution_mode", "object": "scheduled", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/seed-bodhi-02"}
+{"subject": "seed-bodhi-02", "predicate": "implements_contract", "object": "bodhi.dialectic.v1", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/seed-bodhi-02"}
 {"subject": "seed-bodhi-02", "predicate": "runs_workflow", "object": "Seed-Bodhi-02 Dialectic Invariant Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/seed-bodhi-02"}
 {"subject": "shunya", "predicate": "belongs_to_sub_ecosystem", "object": "P5_SENSORY_SWARM_CORE", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/shunya"}
 {"subject": "shunya", "predicate": "execution_mode", "object": "scheduled", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/shunya"}
@@ -233,6 +258,8 @@
 {"subject": "storage", "predicate": "runs_workflow", "object": "Storage Sovereign Vault Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/storage"}
 {"subject": "switch", "predicate": "belongs_to_sub_ecosystem", "object": "P2_SOFTWARE_FACTORY", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/switch"}
 {"subject": "switch", "predicate": "execution_mode", "object": "on_demand", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/switch"}
+{"subject": "switch", "predicate": "implements_contract", "object": "bodhi.switch.v2", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/switch"}
+{"subject": "switch", "predicate": "runs_workflow", "object": "Switch Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/switch"}
 {"subject": "tactile", "predicate": "belongs_to_sub_ecosystem", "object": "P5_SENSORY_SWARM_CORE", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/tactile"}
 {"subject": "tactile", "predicate": "execution_mode", "object": "scheduled", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/tactile"}
 {"subject": "tactile", "predicate": "implements_contract", "object": "bodhi.tactile.v1", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/tactile"}
@@ -242,6 +269,8 @@
 {"subject": "tag", "predicate": "runs_workflow", "object": "Tag Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/tag"}
 {"subject": "testing", "predicate": "belongs_to_sub_ecosystem", "object": "P2_SOFTWARE_FACTORY", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/testing"}
 {"subject": "testing", "predicate": "execution_mode", "object": "on_demand", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/testing"}
+{"subject": "testing", "predicate": "implements_contract", "object": "bodhi.testing.v2", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/testing"}
+{"subject": "testing", "predicate": "runs_workflow", "object": "Testing Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/testing"}
 {"subject": "thalamus", "predicate": "belongs_to_sub_ecosystem", "object": "P5_SENSORY_SWARM_CORE", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/thalamus"}
 {"subject": "thalamus", "predicate": "execution_mode", "object": "scheduled", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/thalamus"}
 {"subject": "thalamus", "predicate": "runs_workflow", "object": "Vòng Đời Đồi Thị Nâng Chiều (Thalamus HA)", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/thalamus"}
@@ -267,6 +296,8 @@
 {"subject": "vault-04", "predicate": "runs_workflow", "object": "Vault-04 Pan-Lineage Autonomic Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/vault-04"}
 {"subject": "verify", "predicate": "belongs_to_sub_ecosystem", "object": "P2_SOFTWARE_FACTORY", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/verify"}
 {"subject": "verify", "predicate": "execution_mode", "object": "on_demand", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/verify"}
+{"subject": "verify", "predicate": "implements_contract", "object": "bodhi.verify.v2", "confidence": 1.0, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/verify"}
+{"subject": "verify", "predicate": "runs_workflow", "object": "Verify Lifecycle", "confidence": 0.99, "source": "atlas_live_topology", "provenance_url": "https://github.com/100048777766367/verify"}
 {"subject": "Bodhi-Atlas", "predicate": "enforces_metric", "object": "Monotonic High-Water Mark", "confidence": 1.0, "source": "bodhi_constitution", "provenance_url": "https://github.com/100048777766367/storage/blob/main/NAMING_STANDARD.md"}
 {"subject": "Bodhi-Atlas", "predicate": "monitors_sub_ecosystems", "object": "5 Bodhi Sub-Ecosystems", "confidence": 1.0, "source": "bodhi_constitution", "provenance_url": "https://github.com/100048777766367/storage/blob/main/NAMING_STANDARD.md"}
 {"subject": "Bodhi-Console", "predicate": "renders_dashboard", "object": "13-Stage Andon Conveyor", "confidence": 1.0, "source": "bodhi_constitution", "provenance_url": "https://github.com/100048777766367/storage/blob/main/NAMING_STANDARD.md"}
@@ -417,6 +448,8 @@
 {"subject": "Autopoiesis", "predicate": "is_a", "object": "System capable of producing itself", "confidence": 0.99, "source": "wikipedia_rest_api", "provenance_url": "https://en.wikipedia.org/wiki/Autopoiesis"}
 {"subject": "Byzantine fault", "predicate": "is_a", "object": "Fault in a computer system that presents different symptoms to different observers", "confidence": 0.99, "source": "wikipedia_rest_api", "provenance_url": "https://en.wikipedia.org/wiki/Byzantine_fault"}
 {"subject": "Cheminformatics", "predicate": "is_a", "object": "Computational chemistry", "confidence": 0.99, "source": "wikipedia_rest_api", "provenance_url": "https://en.wikipedia.org/wiki/Cheminformatics"}
+{"subject": "Docker (software)", "predicate": "defined_as", "object": "Docker is a set of products that uses operating system-level virtualization to deliver software in packages called containers", "confidence": 0.98, "source": "wikipedia_rest_api", "provenance_url": "https://en.wikipedia.org/wiki/Docker_(software)"}
+{"subject": "Docker (software)", "predicate": "is_a", "object": "Software for deploying containerized applications", "confidence": 0.99, "source": "wikipedia_rest_api", "provenance_url": "https://en.wikipedia.org/wiki/Docker_(software)"}
 {"subject": "Homeostasis", "predicate": "defined_as", "object": "In biology, homeostasis is the process by which living organisms maintain relatively stable internal physical and chemical conditions despite changes in their internal or external environment", "confidence": 0.98, "source": "wikipedia_rest_api", "provenance_url": "https://en.wikipedia.org/wiki/Homeostasis"}
 {"subject": "Homeostasis", "predicate": "is_a", "object": "Stability of internal conditions in living organisms", "confidence": 0.99, "source": "wikipedia_rest_api", "provenance_url": "https://en.wikipedia.org/wiki/Homeostasis"}
 {"subject": "Knowledge graph", "predicate": "defined_as", "object": "In knowledge representation and reasoning, a knowledge graph is a knowledge base that uses a graph-structured data model or topology to represent and operate on data", "confidence": 0.98, "source": "wikipedia_rest_api", "provenance_url": "https://en.wikipedia.org/wiki/Knowledge_graph"}
@@ -425,7 +458,6 @@
 {"subject": "Neo4j", "predicate": "is_a", "object": "Graph database implemented in Java", "confidence": 0.99, "source": "wikipedia_rest_api", "provenance_url": "https://en.wikipedia.org/wiki/Neo4j"}
 {"subject": "PubChem", "predicate": "defined_as", "object": "PubChem is a database of chemicals and their activities against biological assays", "confidence": 0.98, "source": "wikipedia_rest_api", "provenance_url": "https://en.wikipedia.org/wiki/PubChem"}
 {"subject": "PubChem", "predicate": "is_a", "object": "Chemical information database", "confidence": 0.99, "source": "wikipedia_rest_api", "provenance_url": "https://en.wikipedia.org/wiki/PubChem"}
-{"subject": "Python (programming language)", "predicate": "is_a", "object": "General-purpose programming language", "confidence": 0.99, "source": "wikipedia_rest_api", "provenance_url": "https://en.wikipedia.org/wiki/Python_(programming_language)"}
 {"subject": "Quantization (signal processing)", "predicate": "defined_as", "object": "In mathematics and digital signal processing, quantization is the process of mapping input values from a large set to output values in a (countable) smaller set, often with a finite number of elements", "confidence": 0.98, "source": "wikipedia_rest_api", "provenance_url": "https://en.wikipedia.org/wiki/Quantization_(signal_processing)"}
 {"subject": "Quantization (signal processing)", "predicate": "is_a", "object": "Process of mapping a continuous set to a countable set", "confidence": 0.99, "source": "wikipedia_rest_api", "provenance_url": "https://en.wikipedia.org/wiki/Quantization_(signal_processing)"}
 {"subject": "RDKit", "predicate": "defined_as", "object": "RDKit is open-source toolkit for cheminformatics", "confidence": 0.98, "source": "wikipedia_rest_api", "provenance_url": "https://en.wikipedia.org/wiki/RDKit"}

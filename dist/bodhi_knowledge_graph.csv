@@ -15,8 +15,11 @@ choice,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,http
 choice,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/choice
 clean,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/clean
 clean,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/clean
+clean,implements_contract,bodhi.clean.v2,1.0,atlas_live_topology,https://github.com/100048777766367/clean
+clean,runs_workflow,Clean Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/clean
 cochlea,belongs_to_sub_ecosystem,P5_SENSORY_SWARM_CORE,1.0,atlas_live_topology,https://github.com/100048777766367/cochlea
 cochlea,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/cochlea
+cochlea,implements_contract,bodhi.audio.v1,1.0,atlas_live_topology,https://github.com/100048777766367/cochlea
 cochlea,runs_workflow,Vòng Đời Ốc Tai Sinh Học (Cochlea HA),0.99,atlas_live_topology,https://github.com/100048777766367/cochlea
 console,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/console
 console,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/console
@@ -33,6 +36,7 @@ cover,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https
 cover,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/cover
 distill,belongs_to_sub_ecosystem,P3_INDUSTRIAL_PIPELINE,1.0,atlas_live_topology,https://github.com/100048777766367/distill
 distill,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/distill
+distill,implements_contract,bodhi.contract.v1,1.0,atlas_live_topology,https://github.com/100048777766367/distill
 distill,runs_workflow,One-Shot Genesis Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/distill
 distill-01,belongs_to_sub_ecosystem,P3_INDUSTRIAL_PIPELINE,1.0,atlas_live_topology,https://github.com/100048777766367/distill-01
 distill-01,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/distill-01
@@ -47,23 +51,28 @@ forge,implements_contract,bodhi.contract.v1,1.0,atlas_live_topology,https://gith
 forge,runs_workflow,Forge Compute Foundry Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/forge
 genome,belongs_to_sub_ecosystem,P1_CONSTITUTION_CONTROL,1.0,atlas_live_topology,https://github.com/100048777766367/genome
 genome,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/genome
+genome,implements_contract,bodhi.genome.v1,1.0,atlas_live_topology,https://github.com/100048777766367/genome
 genome,runs_workflow,Unified Prodigy Genome Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/genome
 golem,belongs_to_sub_ecosystem,P3_INDUSTRIAL_PIPELINE,1.0,atlas_live_topology,https://github.com/100048777766367/golem
 golem,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/golem
+golem,implements_contract,bodhi.contract.v1,1.0,atlas_live_topology,https://github.com/100048777766367/golem
 golem,runs_workflow,Golem Autonomous Action Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/golem
 homeostasis,belongs_to_sub_ecosystem,P1_CONSTITUTION_CONTROL,1.0,atlas_live_topology,https://github.com/100048777766367/homeostasis
 homeostasis,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/homeostasis
-homeostasis,implements_contract,bodhi.contract.v1,1.0,atlas_live_topology,https://github.com/100048777766367/homeostasis
+homeostasis,implements_contract,bodhi.homeostasis.v2,1.0,atlas_live_topology,https://github.com/100048777766367/homeostasis
 homeostasis,runs_workflow,Homeostasis Sovereign Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/homeostasis
 investigation,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/investigation
 investigation,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/investigation
 manifest,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/manifest
 manifest,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/manifest
+manifest,implements_contract,bodhi.manifest.v2,1.0,atlas_live_topology,https://github.com/100048777766367/manifest
+manifest,runs_workflow,Manifest Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/manifest
 medicine,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/medicine
 medicine,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/medicine
 metal,belongs_to_sub_ecosystem,P1_CONSTITUTION_CONTROL,1.0,atlas_live_topology,https://github.com/100048777766367/metal
 metal,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/metal
-metal,runs_workflow,Metal Industrial Commercial Foundry Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/metal
+metal,implements_contract,bodhi.metal.v2,1.0,atlas_live_topology,https://github.com/100048777766367/metal
+metal,runs_workflow,Metal Real GraphRAG & SFT Foundry Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/metal
 monad,belongs_to_sub_ecosystem,P5_SENSORY_SWARM_CORE,1.0,atlas_live_topology,https://github.com/100048777766367/monad
 monad,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/monad
 monad,runs_workflow,Monad Multi-Tentacle Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/monad
@@ -82,6 +91,7 @@ motor,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048
 motor,runs_workflow,Vòng Đời Cơ Bắp Vận Động (Motor HA),0.99,atlas_live_topology,https://github.com/100048777766367/motor
 neuron,belongs_to_sub_ecosystem,P5_SENSORY_SWARM_CORE,1.0,atlas_live_topology,https://github.com/100048777766367/neuron
 neuron,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/neuron
+neuron,implements_contract,bodhi.contract.v1,1.0,atlas_live_topology,https://github.com/100048777766367/neuron
 neuron,runs_workflow,Neuron Sovereign Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/neuron
 nexus,belongs_to_sub_ecosystem,P4_NEXUS_CONSTELLATION,1.0,atlas_live_topology,https://github.com/100048777766367/nexus
 nexus,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/nexus
@@ -89,9 +99,11 @@ nexus,implements_contract,bodhi.nexus.v1,1.0,atlas_live_topology,https://github.
 nexus,runs_workflow,Nexus Omni-Convergence Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/nexus
 nexus-01,belongs_to_sub_ecosystem,P4_NEXUS_CONSTELLATION,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-01
 nexus-01,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-01
+nexus-01,implements_contract,bodhi.nexus.v2,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-01
 nexus-01,runs_workflow,Nexus-01 Decomposed Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/nexus-01
 nexus-02,belongs_to_sub_ecosystem,P4_NEXUS_CONSTELLATION,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-02
 nexus-02,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-02
+nexus-02,implements_contract,bodhi.nexus.v3,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-02
 nexus-02,runs_workflow,Nexus-02 Immune Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/nexus-02
 nexus-03,belongs_to_sub_ecosystem,P4_NEXUS_CONSTELLATION,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-03
 nexus-03,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-03
@@ -103,6 +115,7 @@ nexus-04,implements_contract,bodhi.nexus.v4,1.0,atlas_live_topology,https://gith
 nexus-04,runs_workflow,Nexus-04 Fractal Mitosis Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/nexus-04
 nexus-05,belongs_to_sub_ecosystem,P4_NEXUS_CONSTELLATION,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-05
 nexus-05,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-05
+nexus-05,implements_contract,bodhi.nexus.v5,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-05
 nexus-05,runs_workflow,Nexus-05 Omni-Transmuter Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/nexus-05
 nexus-06,belongs_to_sub_ecosystem,P4_NEXUS_CONSTELLATION,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-06
 nexus-06,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-06
@@ -161,6 +174,8 @@ on,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://
 on,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/on
 open,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/open
 open,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/open
+open,implements_contract,bodhi.open.v2,1.0,atlas_live_topology,https://github.com/100048777766367/open
+open,runs_workflow,Open Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/open
 open-code,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/open-code
 open-code,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/open-code
 open-dir,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/open-dir
@@ -175,14 +190,19 @@ oracle,implements_contract,bodhi.contract.v1,1.0,atlas_live_topology,https://git
 oracle,runs_workflow,Oracle Ground-Truth Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/oracle
 pilot,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/pilot
 pilot,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/pilot
+pilot,implements_contract,bodhi.pilot.v2,1.0,atlas_live_topology,https://github.com/100048777766367/pilot
+pilot,runs_workflow,Pilot Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/pilot
 quarantine,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/quarantine
 quarantine,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/quarantine
+quarantine,implements_contract,bodhi.quarantine.v2,1.0,atlas_live_topology,https://github.com/100048777766367/quarantine
+quarantine,runs_workflow,Quarantine Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/quarantine
 refinery,belongs_to_sub_ecosystem,P3_INDUSTRIAL_PIPELINE,1.0,atlas_live_topology,https://github.com/100048777766367/refinery
 refinery,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/refinery
 refinery,implements_contract,bodhi.refinery.q1,1.0,atlas_live_topology,https://github.com/100048777766367/refinery
 refinery,runs_workflow,Independent Refinery Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/refinery
 refinery-01,belongs_to_sub_ecosystem,P3_INDUSTRIAL_PIPELINE,1.0,atlas_live_topology,https://github.com/100048777766367/refinery-01
 refinery-01,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/refinery-01
+refinery-01,implements_contract,bodhi.refinery.q1,1.0,atlas_live_topology,https://github.com/100048777766367/refinery-01
 refinery-01,runs_workflow,Refinery-01 Independent Cleanroom Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/refinery-01
 release,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/release
 release,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/release
@@ -195,10 +215,14 @@ retina-evolved,implements_contract,bodhi.retina-evolved.v1,1.0,atlas_live_topolo
 retina-evolved,runs_workflow,retina-evolved Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/retina-evolved
 review,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/review
 review,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/review
+review,implements_contract,bodhi.review.v2,1.0,atlas_live_topology,https://github.com/100048777766367/review
+review,runs_workflow,Review Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/review
 rollback,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/rollback
 rollback,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/rollback
 seal,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/seal
 seal,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/seal
+seal,implements_contract,bodhi.seal.v2,1.0,atlas_live_topology,https://github.com/100048777766367/seal
+seal,runs_workflow,Seal Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/seal
 seed,belongs_to_sub_ecosystem,P5_SENSORY_SWARM_CORE,1.0,atlas_live_topology,https://github.com/100048777766367/seed
 seed,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/seed
 seed,implements_contract,bodhi.seed.v1,1.0,atlas_live_topology,https://github.com/100048777766367/seed
@@ -217,6 +241,7 @@ seed-bodhi,implements_contract,bodhi.seed.v2,1.0,atlas_live_topology,https://git
 seed-bodhi,runs_workflow,Seed-Bodhi Wisdom Invariant Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/seed-bodhi
 seed-bodhi-02,belongs_to_sub_ecosystem,P5_SENSORY_SWARM_CORE,1.0,atlas_live_topology,https://github.com/100048777766367/seed-bodhi-02
 seed-bodhi-02,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/seed-bodhi-02
+seed-bodhi-02,implements_contract,bodhi.dialectic.v1,1.0,atlas_live_topology,https://github.com/100048777766367/seed-bodhi-02
 seed-bodhi-02,runs_workflow,Seed-Bodhi-02 Dialectic Invariant Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/seed-bodhi-02
 shunya,belongs_to_sub_ecosystem,P5_SENSORY_SWARM_CORE,1.0,atlas_live_topology,https://github.com/100048777766367/shunya
 shunya,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/shunya
@@ -234,6 +259,8 @@ storage,implements_contract,bodhi.storage.v2,1.0,atlas_live_topology,https://git
 storage,runs_workflow,Storage Sovereign Vault Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/storage
 switch,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/switch
 switch,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/switch
+switch,implements_contract,bodhi.switch.v2,1.0,atlas_live_topology,https://github.com/100048777766367/switch
+switch,runs_workflow,Switch Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/switch
 tactile,belongs_to_sub_ecosystem,P5_SENSORY_SWARM_CORE,1.0,atlas_live_topology,https://github.com/100048777766367/tactile
 tactile,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/tactile
 tactile,implements_contract,bodhi.tactile.v1,1.0,atlas_live_topology,https://github.com/100048777766367/tactile
@@ -243,6 +270,8 @@ tag,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/10004877
 tag,runs_workflow,Tag Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/tag
 testing,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/testing
 testing,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/testing
+testing,implements_contract,bodhi.testing.v2,1.0,atlas_live_topology,https://github.com/100048777766367/testing
+testing,runs_workflow,Testing Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/testing
 thalamus,belongs_to_sub_ecosystem,P5_SENSORY_SWARM_CORE,1.0,atlas_live_topology,https://github.com/100048777766367/thalamus
 thalamus,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/thalamus
 thalamus,runs_workflow,Vòng Đời Đồi Thị Nâng Chiều (Thalamus HA),0.99,atlas_live_topology,https://github.com/100048777766367/thalamus
@@ -268,6 +297,8 @@ vault-04,implements_contract,bodhi.contract.v1,1.0,atlas_live_topology,https://g
 vault-04,runs_workflow,Vault-04 Pan-Lineage Autonomic Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/vault-04
 verify,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/verify
 verify,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/verify
+verify,implements_contract,bodhi.verify.v2,1.0,atlas_live_topology,https://github.com/100048777766367/verify
+verify,runs_workflow,Verify Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/verify
 Bodhi-Atlas,enforces_metric,Monotonic High-Water Mark,1.0,bodhi_constitution,https://github.com/100048777766367/storage/blob/main/NAMING_STANDARD.md
 Bodhi-Atlas,monitors_sub_ecosystems,5 Bodhi Sub-Ecosystems,1.0,bodhi_constitution,https://github.com/100048777766367/storage/blob/main/NAMING_STANDARD.md
 Bodhi-Console,renders_dashboard,13-Stage Andon Conveyor,1.0,bodhi_constitution,https://github.com/100048777766367/storage/blob/main/NAMING_STANDARD.md
@@ -418,6 +449,8 @@ keyword:wpesetd,defines_role,BẢN THỂ TRIẾT HỌC GỐC (Ontology v2.0 & 3-
 Autopoiesis,is_a,System capable of producing itself,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Autopoiesis
 Byzantine fault,is_a,Fault in a computer system that presents different symptoms to different observers,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Byzantine_fault
 Cheminformatics,is_a,Computational chemistry,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Cheminformatics
+Docker (software),defined_as,Docker is a set of products that uses operating system-level virtualization to deliver software in packages called containers,0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Docker_(software)
+Docker (software),is_a,Software for deploying containerized applications,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Docker_(software)
 Homeostasis,defined_as,"In biology, homeostasis is the process by which living organisms maintain relatively stable internal physical and chemical conditions despite changes in their internal or external environment",0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Homeostasis
 Homeostasis,is_a,Stability of internal conditions in living organisms,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Homeostasis
 Knowledge graph,defined_as,"In knowledge representation and reasoning, a knowledge graph is a knowledge base that uses a graph-structured data model or topology to represent and operate on data",0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Knowledge_graph
@@ -426,7 +459,6 @@ Merkle tree,is_a,Type of data structure,0.99,wikipedia_rest_api,https://en.wikip
 Neo4j,is_a,Graph database implemented in Java,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Neo4j
 PubChem,defined_as,PubChem is a database of chemicals and their activities against biological assays,0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/PubChem
 PubChem,is_a,Chemical information database,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/PubChem
-Python (programming language),is_a,General-purpose programming language,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Python_(programming_language)
 Quantization (signal processing),defined_as,"In mathematics and digital signal processing, quantization is the process of mapping input values from a large set to output values in a (countable) smaller set, often with a finite number of elements",0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Quantization_(signal_processing)
 Quantization (signal processing),is_a,Process of mapping a continuous set to a countable set,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Quantization_(signal_processing)
 RDKit,defined_as,RDKit is open-source toolkit for cheminformatics,0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/RDKit
