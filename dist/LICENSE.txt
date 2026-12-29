@@ -1,2 +1,4 @@
-COMMERCIAL ROYALTY-FREE DATASET LICENSE (V1.0)
-Permitted for unlimited commercial AI training & GraphRAG usage.
+BODHI-METAL OPEN DATA LICENSE (ODC-BY / APACHE-2.0 CODE)
+- Software (`symbolic_engine.py`, `benchmark_falsification.py`, `kernel.py`): Apache-2.0.
+- PubChem molecular facts: attributed to NCBI PubChem PUG REST (https://pubchem.ncbi.nlm.nih.gov/docs/citation-guidelines).
+- Wikipedia facts: attributed to Wikipedia contributors (CC BY-SA 4.0).

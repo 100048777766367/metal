@@ -1,0 +1,47 @@
+{
+  "schema": "bodhi.metal.sla.v2",
+  "epoch": 178,
+  "generated_utc": "2026-12-29 00:30 UTC",
+  "zero_synthetic_padding_verified": true,
+  "zero_pii_verified": true,
+  "empirical_benchmark": {
+    "benchmark_status": "ALL_5_EMPIRICAL_GATES_PASSED",
+    "graph_stats": {
+      "total_triplets": 438,
+      "unique_entities": 436,
+      "unique_predicates": 27,
+      "synthetic_padded_triplets": 0,
+      "synthetic_padding_ratio": 0.0,
+      "sources": {
+        "atlas_live_topology": 269,
+        "bodhi_constitution": 14,
+        "pubchem_pug_rest_live": 72,
+        "storage_naming_registry": 61,
+        "wikipedia_rest_api": 22
+      }
+    },
+    "sft_validation": {
+      "total_sft_examples": 453,
+      "abstention_examples": 15,
+      "median_answer_chars": 175,
+      "all_6_sft_gates_passed": true
+    },
+    "falsification": {
+      "true_edge_samples": 50,
+      "true_edge_recall_pct": 100.0,
+      "adversarial_samples": 50,
+      "hallucination_rate_pct": 0.0
+    },
+    "latency_ms": {
+      "p50": 0.016,
+      "p99": 0.02
+    }
+  },
+  "artifact_sha256": {
+    "bodhi_knowledge_graph.jsonl": "8f1a002fe0044fafaa7c703241a2dec3faaa8a1501b9b7a7d33e2effb767661b",
+    "bodhi_knowledge_graph.csv": "85da476bcbde920a5910f4e3fd74dd11b8f93472a9724cbdfa88d1e91e22d958",
+    "neo4j_import.cypher": "aeb60fe308eb0dea40da69c35abbf5a2aedb435d08426c2d783a42920808b1f8",
+    "train_sft.jsonl": "26aa410c9b937d67ce997ab9dcff305dd0c58c786d0dd4a99c18adf6d7d9453e",
+    "DATA_DICTIONARY.md": "dc9970f357da4836b08508d967ac8989791170ab9fb4df3564676a81b9aeb884"
+  }
+}

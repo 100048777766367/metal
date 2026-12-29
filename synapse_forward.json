@@ -1,0 +1,10 @@
+{
+    "contract": "bodhi.metal.v2",
+    "identity": "100048777766367/metal",
+    "epoch": 178,
+    "timestamp": 1798504253,
+    "real_triplets_count": 438,
+    "synthetic_padding_ratio": 0.0,
+    "hallucination_rate_pct": 0.0,
+    "cid": "8a89ecd1f70ddd58e97b3d9731a8e36c702e8260a909000c29bef2c7186275efdb11bae66fee18eacc66e4c9e640c820ec36b065b568aabdd10a9bfabc3c6e45"
+}
