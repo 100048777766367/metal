@@ -453,15 +453,21 @@ Distributed computing,defined_as,"Distributed computing is a field of computer s
 Distributed computing,is_a,System with multiple networked computers,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Distributed_computing
 Docker (software),defined_as,Docker is a set of products that uses operating system-level virtualization to deliver software in packages called containers,0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Docker_(software)
 Docker (software),is_a,Software for deploying containerized applications,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Docker_(software)
+Fine-tuning (deep learning),defined_as,"In deep learning, fine-tuning is the process of adapting a computational model trained for one task to perform a different, usually more specific, task",0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)
+Fine-tuning (deep learning),is_a,Machine learning technique,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)
 Homeostasis,defined_as,"In biology, homeostasis is the process by which living organisms maintain relatively stable internal physical and chemical conditions despite changes in their internal or external environment",0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Homeostasis
 Homeostasis,is_a,Stability of internal conditions in living organisms,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Homeostasis
 Knowledge graph,defined_as,"In knowledge representation and reasoning, a knowledge graph is a knowledge base that uses a graph-structured data model or topology to represent and operate on data",0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Knowledge_graph
 Knowledge graph,is_a,Type of knowledge base,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Knowledge_graph
 Merkle tree,is_a,Type of data structure,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Merkle_tree
 Neo4j,is_a,Graph database implemented in Java,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Neo4j
+PubChem,defined_as,PubChem is a database of chemicals and their activities against biological assays,0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/PubChem
+PubChem,is_a,Chemical information database,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/PubChem
 Python (programming language),is_a,General-purpose programming language,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Python_(programming_language)
 Quantization (signal processing),defined_as,"In mathematics and digital signal processing, quantization is the process of mapping input values from a large set to output values in a (countable) smaller set, often with a finite number of elements",0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Quantization_(signal_processing)
 Quantization (signal processing),is_a,Process of mapping a continuous set to a countable set,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Quantization_(signal_processing)
+RDKit,defined_as,RDKit is open-source toolkit for cheminformatics,0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/RDKit
+RDKit,is_a,Open-source toolkit for cheminformatics,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/RDKit
 Retrieval-augmented generation,defined_as,Retrieval-augmented generation (RAG) is a technique that enables large language models (LLMs) to retrieve and incorporate new information from external data sources,0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Retrieval-augmented_generation
 Retrieval-augmented generation,is_a,Type of information retrieval using LLMs,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Retrieval-augmented_generation
 SHA-3,defined_as,"SHA-3 is the latest member of the Secure Hash Algorithm family of standards, released by NIST on August 5, 2015",0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/SHA-3
