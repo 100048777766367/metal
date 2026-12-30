@@ -1,7 +1,7 @@
 {
   "schema": "bodhi.metal.sla.v2",
-  "epoch": 182,
-  "generated_utc": "2026-12-30 07:14 UTC",
+  "epoch": 183,
+  "generated_utc": "2026-12-30 16:29 UTC",
   "zero_synthetic_padding_verified": true,
   "zero_pii_verified": true,
   "empirical_benchmark": {
@@ -33,15 +33,15 @@
       "hallucination_rate_pct": 0.0
     },
     "latency_ms": {
-      "p50": 0.027,
-      "p99": 0.033
+      "p50": 0.014,
+      "p99": 0.022
     }
   },
   "artifact_sha256": {
-    "bodhi_knowledge_graph.jsonl": "f4937984d10e3b4405ca04ec58210c14d98407597110c4829dd6dc3bdd3ca731",
-    "bodhi_knowledge_graph.csv": "cc080bfb53372d4bf633da589c4149bbcdb246e4da264f68ad3386d847032e17",
-    "neo4j_import.cypher": "de7c758aa63eb32c6143bdfd280750176bc4a49fb9ef04d7acf0a51afee6aac9",
-    "train_sft.jsonl": "77f3feac7787c15e8421b514eabbb3eb40d944cd769e8815f090310ecd34c964",
-    "DATA_DICTIONARY.md": "4056a326d48903e8e51f7f8ef1a191b1ba08f3c4e367f30e91db74c4ac9bf8aa"
+    "bodhi_knowledge_graph.jsonl": "fbe92174f92a2b1e6c85f8549ebf3e5183effe3ab97d5df52412bfb50e4dc59e",
+    "bodhi_knowledge_graph.csv": "fc2cd10593065891fe6553cc337884814d4d3dd733813df5a46e8338aa7a875a",
+    "neo4j_import.cypher": "b0d2fcd15c52a1456ee1c637532c80f7c7fa150cb918ed98747263d633b2affd",
+    "train_sft.jsonl": "7858202a80957ae382017863af2ad884097263c52f7f4931846387d599cd126b",
+    "DATA_DICTIONARY.md": "623762179aaef5a8d9178a19025bc23ed33b7f063f55739dbd3133dd766a0a9f"
   }
 }
