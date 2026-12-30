@@ -20,6 +20,7 @@ clean,runs_workflow,Clean Lifecycle,0.99,atlas_live_topology,https://github.com/
 cochlea,belongs_to_sub_ecosystem,P5_SENSORY_SWARM_CORE,1.0,atlas_live_topology,https://github.com/100048777766367/cochlea
 cochlea,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/cochlea
 cochlea,implements_contract,bodhi.audio.v1,1.0,atlas_live_topology,https://github.com/100048777766367/cochlea
+cochlea,runs_workflow,Vòng Đời Ốc Tai Sinh Học (Cochlea HA),0.99,atlas_live_topology,https://github.com/100048777766367/cochlea
 console,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/console
 console,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/console
 console,implements_contract,bodhi.console.v2,1.0,atlas_live_topology,https://github.com/100048777766367/console
@@ -450,8 +451,6 @@ Byzantine fault,is_a,Fault in a computer system that presents different symptoms
 Cheminformatics,is_a,Computational chemistry,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Cheminformatics
 Distributed computing,defined_as,"Distributed computing is a field of computer science that studies distributed systems, defined as computer systems whose inter-communicating components are located on different networked computers.",0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Distributed_computing
 Distributed computing,is_a,System with multiple networked computers,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Distributed_computing
-Docker (software),defined_as,Docker is a set of products that uses operating system-level virtualization to deliver software in packages called containers,0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Docker_(software)
-Docker (software),is_a,Software for deploying containerized applications,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Docker_(software)
 Homeostasis,defined_as,"In biology, homeostasis is the process by which living organisms maintain relatively stable internal physical and chemical conditions despite changes in their internal or external environment",0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Homeostasis
 Homeostasis,is_a,Stability of internal conditions in living organisms,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Homeostasis
 Knowledge graph,defined_as,"In knowledge representation and reasoning, a knowledge graph is a knowledge base that uses a graph-structured data model or topology to represent and operate on data",0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Knowledge_graph

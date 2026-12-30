@@ -17,18 +17,18 @@ tags:
 
 # 🪙 BODHI-METAL v2.0 — ĐỒ THỊ TRI THỨC THỰC, CHATML SFT & ĐỘNG CƠ GRAPHRAG (`0%` PADDING GIẢ)
 
-> **Kỷ nguyên:** `#181` | **Cập nhật:** `2026-12-29 22:24 UTC` | **Chứng chỉ CID:** `13735b159cdcfc9c87aac1a3...`
+> **Kỷ nguyên:** `#182` | **Cập nhật:** `2026-12-30 07:14 UTC` | **Chứng chỉ CID:** `838df1d45d4dd56bb688038d...`
 > **Cam kết thực chứng:** **0.0% padding giả (`connected_axis_*`)** · **0.0% ảo giác (Falsification Verified)** · **100% dữ liệu có nguồn gốc kiểm chứng được**.
 
 ## 📊 Chứng Nhận Kiểm Định Thực Nghiệm (`benchmark_falsification.py`)
 
 | Cổng Kiểm Định Thực Nghiệm | Kết Quả Thực | Trạng Thái |
 | :--- | :---: | :---: |
-| **Tổng tam thức thực có nguồn gốc** | **`470` triplets** (`466` thực thể) | 🟢 100% REAL |
+| **Tổng tam thức thực có nguồn gốc** | **`469` triplets** (`464` thực thể) | 🟢 100% REAL |
 | **Tỉ lệ padding giả (`connected_axis_*`)** | **`0.0%`** | 🟢 ZERO PADDING |
-| **Bộ dữ liệu ChatML SFT (`train_sft.jsonl`)** | **`485` mẫu** (`6/6` cổng SFT pass) | 🟢 READY FOR LORA/SFT |
+| **Bộ dữ liệu ChatML SFT (`train_sft.jsonl`)** | **`484` mẫu** (`6/6` cổng SFT pass) | 🟢 READY FOR LORA/SFT |
 | **Độ thu hồi cạnh thật / Tỉ lệ ảo giác** | **`100.0%` / `0.0%`** | 🟢 ZERO HALLUCINATION |
-| **Độ trễ truy vấn đa bước BFS (p50 / p99)** | **`0.021 ms` / `0.035 ms`** | 🟢 SUB-MILLISECOND |
+| **Độ trễ truy vấn đa bước BFS (p50 / p99)** | **`0.027 ms` / `0.033 ms`** | 🟢 SUB-MILLISECOND |
 
 ## 🚀 Dùng Ngay Trong 5 Giây (Không Cần Thư Viện Ngoài)
 ```bash
@@ -45,4 +45,4 @@ python benchmark_falsification.py
 4. `dist/train_sft.jsonl` — Tập huấn luyện ChatML (`system`/`user`/`assistant`) kèm mẫu chống ảo giác
 5. `symbolic_engine.py` — Động cơ CLI & thư viện BFS GraphRAG 0% ảo giác
 6. `dist/DATA_DICTIONARY.md` & `dist/SLA_CERTIFICATE.json` — Từ điển dữ liệu & chứng chỉ SHA-256
-7. `dist/Bodhi_Metal_Real_GraphRAG_Pack.zip` — Gói nén tự chạy hoàn chỉnh (`46,693` bytes)
+7. `dist/Bodhi_Metal_Real_GraphRAG_Pack.zip` — Gói nén tự chạy hoàn chỉnh (`46,373` bytes)
