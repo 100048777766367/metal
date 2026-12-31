@@ -1,19 +1,19 @@
 {
   "schema": "bodhi.metal.sla.v2",
-  "epoch": 184,
-  "generated_utc": "2026-12-30 22:28 UTC",
+  "epoch": 185,
+  "generated_utc": "2026-12-31 07:19 UTC",
   "zero_synthetic_padding_verified": true,
   "zero_pii_verified": true,
   "empirical_benchmark": {
     "benchmark_status": "ALL_5_EMPIRICAL_GATES_PASSED",
     "graph_stats": {
-      "total_triplets": 475,
-      "unique_entities": 473,
+      "total_triplets": 473,
+      "unique_entities": 471,
       "unique_predicates": 27,
       "synthetic_padded_triplets": 0,
       "synthetic_padding_ratio": 0.0,
       "sources": {
-        "atlas_live_topology": 300,
+        "atlas_live_topology": 298,
         "bodhi_constitution": 14,
         "pubchem_pug_rest_live": 72,
         "storage_naming_registry": 61,
@@ -21,7 +21,7 @@
       }
     },
     "sft_validation": {
-      "total_sft_examples": 490,
+      "total_sft_examples": 488,
       "abstention_examples": 15,
       "median_answer_chars": 175,
       "all_6_sft_gates_passed": true
@@ -33,15 +33,15 @@
       "hallucination_rate_pct": 0.0
     },
     "latency_ms": {
-      "p50": 0.021,
-      "p99": 0.036
+      "p50": 0.016,
+      "p99": 0.026
     }
   },
   "artifact_sha256": {
-    "bodhi_knowledge_graph.jsonl": "fc9f484ade07da247e064af6bc98aece7a1b1461e6f332c637a439899d5300ee",
-    "bodhi_knowledge_graph.csv": "baa0412506e356d97726dd142e42374ee424060c6d0ea0cc45d959ca9ae111be",
-    "neo4j_import.cypher": "9173e03b7ae2acd89873ccd849f5fb9fb6c3539b3c0c0be317ed2739678a4f12",
-    "train_sft.jsonl": "93c127d8c0f2ff6db0289b87c06e3620d857837daf097ebb465a4e139a55ab03",
-    "DATA_DICTIONARY.md": "0e78e594deee50c86e2c482736f2eb51f268c44dfde6df6c1d9965b17d8ac241"
+    "bodhi_knowledge_graph.jsonl": "f8951062107daec3bc66bf285b2045a6e60158deadf81c4a4ff1ad9223fb6205",
+    "bodhi_knowledge_graph.csv": "32dab6688effedf52a4149f39623610de4dd25e56c68680ffcc997214405877c",
+    "neo4j_import.cypher": "ddff8288c8e27257cdfc5e729c373e7d96bfa9a446d3ba7d318e1747a11d1953",
+    "train_sft.jsonl": "44a2f4ef7df1da7bce7ffffbdcd101757c89ec6e616050d7b4a0d00614934f38",
+    "DATA_DICTIONARY.md": "e64481bae1743ef9aa6abb106dbcd2510a15774c880dc2a5b1300cd45806deed"
   }
 }
