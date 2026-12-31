@@ -88,6 +88,7 @@ monitor,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,htt
 monitor,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/monitor
 motor,belongs_to_sub_ecosystem,P5_SENSORY_SWARM_CORE,1.0,atlas_live_topology,https://github.com/100048777766367/motor
 motor,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/motor
+motor,runs_workflow,Vòng Đời Cơ Bắp Vận Động (Motor HA),0.99,atlas_live_topology,https://github.com/100048777766367/motor
 neuron,belongs_to_sub_ecosystem,P5_SENSORY_SWARM_CORE,1.0,atlas_live_topology,https://github.com/100048777766367/neuron
 neuron,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/neuron
 neuron,implements_contract,bodhi.contract.v1,1.0,atlas_live_topology,https://github.com/100048777766367/neuron
@@ -139,7 +140,6 @@ nexus-10,runs_workflow,Nexus-10 Decagon Indra Lifecycle,0.99,atlas_live_topology
 nexus-11,belongs_to_sub_ecosystem,P4_NEXUS_CONSTELLATION,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-11
 nexus-11,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-11
 nexus-11,implements_contract,bodhi.nexus.v11,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-11
-nexus-11,runs_workflow,Nexus-11 Undecagon Oversoul Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/nexus-11
 nexus-12,belongs_to_sub_ecosystem,P4_NEXUS_CONSTELLATION,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-12
 nexus-12,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-12
 nexus-12,implements_contract,bodhi.nexus.v12,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-12
@@ -263,6 +263,7 @@ switch,runs_workflow,Switch Lifecycle,0.99,atlas_live_topology,https://github.co
 tactile,belongs_to_sub_ecosystem,P5_SENSORY_SWARM_CORE,1.0,atlas_live_topology,https://github.com/100048777766367/tactile
 tactile,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/tactile
 tactile,implements_contract,bodhi.tactile.v1,1.0,atlas_live_topology,https://github.com/100048777766367/tactile
+tactile,runs_workflow,Vòng Đời Làn Da Sinh Tồn (Tactile HA),0.99,atlas_live_topology,https://github.com/100048777766367/tactile
 tag,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/tag
 tag,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/tag
 tag,runs_workflow,Tag Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/tag
@@ -447,12 +448,10 @@ keyword:wpesetd,defines_role,BẢN THỂ TRIẾT HỌC GỐC (Ontology v2.0 & 3-
 Autopoiesis,is_a,System capable of producing itself,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Autopoiesis
 Byzantine fault,is_a,Fault in a computer system that presents different symptoms to different observers,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Byzantine_fault
 Cheminformatics,is_a,Computational chemistry,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Cheminformatics
-Continuous integration,defined_as,Continuous integration (CI) is the practice of integrating source code changes frequently and ensuring that the integrated codebase is in a workable state,0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Continuous_integration
-Continuous integration,is_a,Software development practice,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Continuous_integration
+Distributed computing,defined_as,"Distributed computing is a field of computer science that studies distributed systems, defined as computer systems whose inter-communicating components are located on different networked computers.",0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Distributed_computing
+Distributed computing,is_a,System with multiple networked computers,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Distributed_computing
 Docker (software),defined_as,Docker is a set of products that uses operating system-level virtualization to deliver software in packages called containers,0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Docker_(software)
 Docker (software),is_a,Software for deploying containerized applications,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Docker_(software)
-Graph database,defined_as,"A graph database (GDB) is a database that uses graph structures for semantic queries with nodes, edges, and properties to represent and store data",0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Graph_database
-Graph database,is_a,Database using graph structures for queries,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Graph_database
 Homeostasis,defined_as,"In biology, homeostasis is the process by which living organisms maintain relatively stable internal physical and chemical conditions despite changes in their internal or external environment",0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Homeostasis
 Homeostasis,is_a,Stability of internal conditions in living organisms,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Homeostasis
 Knowledge graph,defined_as,"In knowledge representation and reasoning, a knowledge graph is a knowledge base that uses a graph-structured data model or topology to represent and operate on data",0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Knowledge_graph

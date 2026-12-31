@@ -1,12 +1,12 @@
 {
-    "generation_epoch": 185,
-    "last_t": 1798701572,
-    "updated_utc": "2026-12-31 07:19 UTC",
-    "real_triplets_count": 473,
-    "sft_examples_count": 488,
+    "generation_epoch": 186,
+    "last_t": 1798735467,
+    "updated_utc": "2026-12-31 16:44 UTC",
+    "real_triplets_count": 472,
+    "sft_examples_count": 487,
     "synthetic_padding_ratio": 0.0,
     "hallucination_rate_pct": 0.0,
     "zip_path": "dist/Bodhi_Metal_Real_GraphRAG_Pack.zip",
-    "quantum_cid": "f40545ac3d446ae381317c9a9d249d8444f54630cc491a62bc9d90ea3708bf28a894c78980cf1f4b9d998dbb3703bc76bd7d75fca8bd3882c51bab2bbab94c28",
+    "quantum_cid": "be800869e782787e51102d8c2305b37dc6de93e1ef7cd199464286649bc9f2572a13e38244900f84fd97f301baae4156d1af9a0c5443ae515e418eaa5a1fab89",
     "status": "metal_v2_real_verified"
 }
