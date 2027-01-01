@@ -66,7 +66,6 @@ investigation,execution_mode,on_demand,1.0,atlas_live_topology,https://github.co
 manifest,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/manifest
 manifest,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/manifest
 manifest,implements_contract,bodhi.manifest.v2,1.0,atlas_live_topology,https://github.com/100048777766367/manifest
-manifest,runs_workflow,Manifest Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/manifest
 medicine,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/medicine
 medicine,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/medicine
 metal,belongs_to_sub_ecosystem,P1_CONSTITUTION_CONTROL,1.0,atlas_live_topology,https://github.com/100048777766367/metal
@@ -92,7 +91,7 @@ motor,runs_workflow,Vòng Đời Cơ Bắp Vận Động (Motor HA),0.99,atlas_l
 neuron,belongs_to_sub_ecosystem,P5_SENSORY_SWARM_CORE,1.0,atlas_live_topology,https://github.com/100048777766367/neuron
 neuron,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/neuron
 neuron,implements_contract,bodhi.contract.v1,1.0,atlas_live_topology,https://github.com/100048777766367/neuron
-neuron,runs_workflow,Neuron Sovereign Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/neuron
+neuron,runs_workflow,Vòng Đời Bầy Nơ-ron Phân Tán (HA),0.99,atlas_live_topology,https://github.com/100048777766367/neuron
 nexus,belongs_to_sub_ecosystem,P4_NEXUS_CONSTELLATION,1.0,atlas_live_topology,https://github.com/100048777766367/nexus
 nexus,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/nexus
 nexus,implements_contract,bodhi.nexus.v1,1.0,atlas_live_topology,https://github.com/100048777766367/nexus
@@ -100,6 +99,7 @@ nexus,runs_workflow,Nexus Omni-Convergence Lifecycle,0.99,atlas_live_topology,ht
 nexus-01,belongs_to_sub_ecosystem,P4_NEXUS_CONSTELLATION,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-01
 nexus-01,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-01
 nexus-01,implements_contract,bodhi.nexus.v2,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-01
+nexus-01,runs_workflow,Nexus-01 Decomposed Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/nexus-01
 nexus-02,belongs_to_sub_ecosystem,P4_NEXUS_CONSTELLATION,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-02
 nexus-02,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-02
 nexus-02,implements_contract,bodhi.nexus.v3,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-02
@@ -111,6 +111,7 @@ nexus-03,runs_workflow,Nexus-03 Autogenic Lifecycle,0.99,atlas_live_topology,htt
 nexus-04,belongs_to_sub_ecosystem,P4_NEXUS_CONSTELLATION,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-04
 nexus-04,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-04
 nexus-04,implements_contract,bodhi.nexus.v4,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-04
+nexus-04,runs_workflow,Nexus-04 Fractal Mitosis Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/nexus-04
 nexus-05,belongs_to_sub_ecosystem,P4_NEXUS_CONSTELLATION,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-05
 nexus-05,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-05
 nexus-05,implements_contract,bodhi.nexus.v5,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-05
@@ -118,9 +119,11 @@ nexus-05,runs_workflow,Nexus-05 Omni-Transmuter Lifecycle,0.99,atlas_live_topolo
 nexus-06,belongs_to_sub_ecosystem,P4_NEXUS_CONSTELLATION,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-06
 nexus-06,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-06
 nexus-06,implements_contract,bodhi.nexus.v6,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-06
+nexus-06,runs_workflow,Nexus-06 Causal Sandbox Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/nexus-06
 nexus-07,belongs_to_sub_ecosystem,P4_NEXUS_CONSTELLATION,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-07
 nexus-07,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-07
 nexus-07,implements_contract,bodhi.nexus.v7,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-07
+nexus-07,runs_workflow,Nexus-07 Sovereign Noosphere Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/nexus-07
 nexus-08,belongs_to_sub_ecosystem,P4_NEXUS_CONSTELLATION,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-08
 nexus-08,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-08
 nexus-08,implements_contract,bodhi.nexus.v8,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-08
@@ -148,7 +151,6 @@ nexus-13,runs_workflow,Nexus-13 Tridecagon Transcendence Lifecycle,0.99,atlas_li
 nexus-14,belongs_to_sub_ecosystem,P4_NEXUS_CONSTELLATION,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-14
 nexus-14,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-14
 nexus-14,implements_contract,bodhi.nexus.v14,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-14
-nexus-14,runs_workflow,Nexus-14 Sovereign Junction Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/nexus-14
 nexus-forge,belongs_to_sub_ecosystem,P4_NEXUS_CONSTELLATION,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-forge
 nexus-forge,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-forge
 nexus-forge,runs_workflow,Nexus Forge Automated Minting Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/nexus-forge
@@ -171,7 +173,6 @@ on,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777
 open,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/open
 open,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/open
 open,implements_contract,bodhi.open.v2,1.0,atlas_live_topology,https://github.com/100048777766367/open
-open,runs_workflow,Open Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/open
 open-code,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/open-code
 open-code,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/open-code
 open-dir,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/open-dir
@@ -212,13 +213,11 @@ retina-evolved,runs_workflow,retina-evolved Lifecycle,0.99,atlas_live_topology,h
 review,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/review
 review,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/review
 review,implements_contract,bodhi.review.v2,1.0,atlas_live_topology,https://github.com/100048777766367/review
-review,runs_workflow,Review Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/review
 rollback,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/rollback
 rollback,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/rollback
 seal,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/seal
 seal,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/seal
 seal,implements_contract,bodhi.seal.v2,1.0,atlas_live_topology,https://github.com/100048777766367/seal
-seal,runs_workflow,Seal Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/seal
 seed,belongs_to_sub_ecosystem,P5_SENSORY_SWARM_CORE,1.0,atlas_live_topology,https://github.com/100048777766367/seed
 seed,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/seed
 seed,implements_contract,bodhi.seed.v1,1.0,atlas_live_topology,https://github.com/100048777766367/seed
@@ -263,7 +262,6 @@ tactile,implements_contract,bodhi.tactile.v1,1.0,atlas_live_topology,https://git
 tactile,runs_workflow,Vòng Đời Làn Da Sinh Tồn (Tactile HA),0.99,atlas_live_topology,https://github.com/100048777766367/tactile
 tag,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/tag
 tag,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/tag
-tag,runs_workflow,Tag Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/tag
 testing,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/testing
 testing,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/testing
 testing,implements_contract,bodhi.testing.v2,1.0,atlas_live_topology,https://github.com/100048777766367/testing
@@ -445,23 +443,23 @@ keyword:wpesetd,defines_role,BẢN THỂ TRIẾT HỌC GỐC (Ontology v2.0 & 3-
 Autopoiesis,is_a,System capable of producing itself,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Autopoiesis
 Byzantine fault,is_a,Fault in a computer system that presents different symptoms to different observers,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Byzantine_fault
 Cheminformatics,is_a,Computational chemistry,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Cheminformatics
+Continuous integration,defined_as,Continuous integration (CI) is the practice of integrating source code changes frequently and ensuring that the integrated codebase is in a workable state,0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Continuous_integration
+Continuous integration,is_a,Software development practice,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Continuous_integration
 Distributed computing,defined_as,"Distributed computing is a field of computer science that studies distributed systems, defined as computer systems whose inter-communicating components are located on different networked computers.",0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Distributed_computing
 Distributed computing,is_a,System with multiple networked computers,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Distributed_computing
 Docker (software),defined_as,Docker is a set of products that uses operating system-level virtualization to deliver software in packages called containers,0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Docker_(software)
 Docker (software),is_a,Software for deploying containerized applications,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Docker_(software)
+Fine-tuning (deep learning),defined_as,"In deep learning, fine-tuning is the process of adapting a computational model trained for one task to perform a different, usually more specific, task",0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)
+Fine-tuning (deep learning),is_a,Machine learning technique,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)
 Homeostasis,defined_as,"In biology, homeostasis is the process by which living organisms maintain relatively stable internal physical and chemical conditions despite changes in their internal or external environment",0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Homeostasis
 Homeostasis,is_a,Stability of internal conditions in living organisms,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Homeostasis
 Knowledge graph,defined_as,"In knowledge representation and reasoning, a knowledge graph is a knowledge base that uses a graph-structured data model or topology to represent and operate on data",0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Knowledge_graph
 Knowledge graph,is_a,Type of knowledge base,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Knowledge_graph
 Merkle tree,is_a,Type of data structure,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Merkle_tree
 Neo4j,is_a,Graph database implemented in Java,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Neo4j
-PubChem,defined_as,PubChem is a database of chemicals and their activities against biological assays,0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/PubChem
-PubChem,is_a,Chemical information database,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/PubChem
 Python (programming language),is_a,General-purpose programming language,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Python_(programming_language)
 Quantization (signal processing),defined_as,"In mathematics and digital signal processing, quantization is the process of mapping input values from a large set to output values in a (countable) smaller set, often with a finite number of elements",0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Quantization_(signal_processing)
 Quantization (signal processing),is_a,Process of mapping a continuous set to a countable set,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Quantization_(signal_processing)
-RDKit,defined_as,RDKit is open-source toolkit for cheminformatics,0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/RDKit
-RDKit,is_a,Open-source toolkit for cheminformatics,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/RDKit
 Retrieval-augmented generation,defined_as,Retrieval-augmented generation (RAG) is a technique that enables large language models (LLMs) to retrieve and incorporate new information from external data sources,0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Retrieval-augmented_generation
 Retrieval-augmented generation,is_a,Type of information retrieval using LLMs,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Retrieval-augmented_generation
 SHA-3,defined_as,"SHA-3 is the latest member of the Secure Hash Algorithm family of standards, released by NIST on August 5, 2015",0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/SHA-3
