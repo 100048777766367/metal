@@ -1,6 +1,6 @@
 # 📖 BODHI-METAL v2.0 DATA DICTIONARY (0% SYNTHETIC PADDING)
 
-- **Generated UTC:** `2026-12-31 22:15 UTC` (Epoch `#187`)
+- **Generated UTC:** `2027-01-01 07:37 UTC` (Epoch `#188`)
 - **Verified Triplets:** `469` (`0` synthetic `connected_axis_*` rows)
 - **ChatML SFT Examples:** `484` (includes anti-hallucination abstention samples)
 
