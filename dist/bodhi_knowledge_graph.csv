@@ -190,9 +190,11 @@ oracle,runs_workflow,Oracle Ground-Truth Lifecycle,0.99,atlas_live_topology,http
 pilot,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/pilot
 pilot,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/pilot
 pilot,implements_contract,bodhi.pilot.v2,1.0,atlas_live_topology,https://github.com/100048777766367/pilot
+pilot,runs_workflow,Pilot Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/pilot
 quarantine,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/quarantine
 quarantine,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/quarantine
 quarantine,implements_contract,bodhi.quarantine.v2,1.0,atlas_live_topology,https://github.com/100048777766367/quarantine
+quarantine,runs_workflow,Quarantine Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/quarantine
 refinery,belongs_to_sub_ecosystem,P3_INDUSTRIAL_PIPELINE,1.0,atlas_live_topology,https://github.com/100048777766367/refinery
 refinery,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/refinery
 refinery,implements_contract,bodhi.refinery.q1,1.0,atlas_live_topology,https://github.com/100048777766367/refinery
@@ -253,6 +255,7 @@ signal,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/10004
 storage,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/storage
 storage,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/storage
 storage,implements_contract,bodhi.storage.v2,1.0,atlas_live_topology,https://github.com/100048777766367/storage
+storage,runs_workflow,Storage Sovereign Vault Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/storage
 switch,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/switch
 switch,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/switch
 switch,implements_contract,bodhi.switch.v2,1.0,atlas_live_topology,https://github.com/100048777766367/switch
@@ -267,6 +270,7 @@ tag,runs_workflow,Tag Lifecycle,0.99,atlas_live_topology,https://github.com/1000
 testing,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/testing
 testing,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/testing
 testing,implements_contract,bodhi.testing.v2,1.0,atlas_live_topology,https://github.com/100048777766367/testing
+testing,runs_workflow,Testing Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/testing
 thalamus,belongs_to_sub_ecosystem,P5_SENSORY_SWARM_CORE,1.0,atlas_live_topology,https://github.com/100048777766367/thalamus
 thalamus,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/thalamus
 thalamus,runs_workflow,Vòng Đời Đồi Thị Nâng Chiều (Thalamus HA),0.99,atlas_live_topology,https://github.com/100048777766367/thalamus
@@ -446,6 +450,8 @@ Byzantine fault,is_a,Fault in a computer system that presents different symptoms
 Cheminformatics,is_a,Computational chemistry,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Cheminformatics
 Continuous integration,defined_as,Continuous integration (CI) is the practice of integrating source code changes frequently and ensuring that the integrated codebase is in a workable state,0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Continuous_integration
 Continuous integration,is_a,Software development practice,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Continuous_integration
+Distributed computing,defined_as,"Distributed computing is a field of computer science that studies distributed systems, defined as computer systems whose inter-communicating components are located on different networked computers.",0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Distributed_computing
+Distributed computing,is_a,System with multiple networked computers,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Distributed_computing
 Docker (software),defined_as,Docker is a set of products that uses operating system-level virtualization to deliver software in packages called containers,0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Docker_(software)
 Docker (software),is_a,Software for deploying containerized applications,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Docker_(software)
 Fine-tuning (deep learning),defined_as,"In deep learning, fine-tuning is the process of adapting a computational model trained for one task to perform a different, usually more specific, task",0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)
@@ -456,9 +462,13 @@ Knowledge graph,defined_as,"In knowledge representation and reasoning, a knowled
 Knowledge graph,is_a,Type of knowledge base,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Knowledge_graph
 Merkle tree,is_a,Type of data structure,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Merkle_tree
 Neo4j,is_a,Graph database implemented in Java,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Neo4j
+PubChem,defined_as,PubChem is a database of chemicals and their activities against biological assays,0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/PubChem
+PubChem,is_a,Chemical information database,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/PubChem
 Python (programming language),is_a,General-purpose programming language,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Python_(programming_language)
 Quantization (signal processing),defined_as,"In mathematics and digital signal processing, quantization is the process of mapping input values from a large set to output values in a (countable) smaller set, often with a finite number of elements",0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Quantization_(signal_processing)
 Quantization (signal processing),is_a,Process of mapping a continuous set to a countable set,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Quantization_(signal_processing)
+RDKit,defined_as,RDKit is open-source toolkit for cheminformatics,0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/RDKit
+RDKit,is_a,Open-source toolkit for cheminformatics,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/RDKit
 Retrieval-augmented generation,defined_as,Retrieval-augmented generation (RAG) is a technique that enables large language models (LLMs) to retrieve and incorporate new information from external data sources,0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Retrieval-augmented_generation
 Retrieval-augmented generation,is_a,Type of information retrieval using LLMs,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Retrieval-augmented_generation
 SHA-3,defined_as,"SHA-3 is the latest member of the Secure Hash Algorithm family of standards, released by NIST on August 5, 2015",0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/SHA-3
