@@ -1,8 +1,8 @@
 # 📖 BODHI-METAL v2.0 DATA DICTIONARY (0% SYNTHETIC PADDING)
 
-- **Generated UTC:** `2027-01-01 16:54 UTC` (Epoch `#189`)
-- **Verified Triplets:** `467` (`0` synthetic `connected_axis_*` rows)
-- **ChatML SFT Examples:** `482` (includes anti-hallucination abstention samples)
+- **Generated UTC:** `2027-01-02 01:38 UTC` (Epoch `#190`)
+- **Verified Triplets:** `466` (`0` synthetic `connected_axis_*` rows)
+- **ChatML SFT Examples:** `481` (includes anti-hallucination abstention samples)
 
 ## Schema (`bodhi_knowledge_graph.jsonl` & `.csv`)
 | Field | Type | Description |

@@ -66,6 +66,7 @@ investigation,execution_mode,on_demand,1.0,atlas_live_topology,https://github.co
 manifest,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/manifest
 manifest,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/manifest
 manifest,implements_contract,bodhi.manifest.v2,1.0,atlas_live_topology,https://github.com/100048777766367/manifest
+manifest,runs_workflow,Manifest Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/manifest
 medicine,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/medicine
 medicine,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/medicine
 metal,belongs_to_sub_ecosystem,P1_CONSTITUTION_CONTROL,1.0,atlas_live_topology,https://github.com/100048777766367/metal
@@ -151,12 +152,12 @@ nexus-13,runs_workflow,Nexus-13 Tridecagon Transcendence Lifecycle,0.99,atlas_li
 nexus-14,belongs_to_sub_ecosystem,P4_NEXUS_CONSTELLATION,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-14
 nexus-14,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-14
 nexus-14,implements_contract,bodhi.nexus.v14,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-14
+nexus-14,runs_workflow,Nexus-14 Sovereign Junction Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/nexus-14
 nexus-forge,belongs_to_sub_ecosystem,P4_NEXUS_CONSTELLATION,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-forge
 nexus-forge,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-forge
 nexus-forge,runs_workflow,Nexus Forge Automated Minting Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/nexus-forge
 nexus-lottery,belongs_to_sub_ecosystem,P4_NEXUS_CONSTELLATION,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-lottery
 nexus-lottery,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-lottery
-nexus-lottery,runs_workflow,Nexus Lottery Scheduled Verifiable Draw,0.99,atlas_live_topology,https://github.com/100048777766367/nexus-lottery
 nexus-treasury,belongs_to_sub_ecosystem,P4_NEXUS_CONSTELLATION,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-treasury
 nexus-treasury,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/nexus-treasury
 nexus-treasury,runs_workflow,Nexus Treasury Autonomous Governance Cycle,0.99,atlas_live_topology,https://github.com/100048777766367/nexus-treasury
@@ -173,6 +174,7 @@ on,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777
 open,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/open
 open,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/open
 open,implements_contract,bodhi.open.v2,1.0,atlas_live_topology,https://github.com/100048777766367/open
+open,runs_workflow,Open Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/open
 open-code,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/open-code
 open-code,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/open-code
 open-dir,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/open-dir
@@ -188,11 +190,9 @@ oracle,runs_workflow,Oracle Ground-Truth Lifecycle,0.99,atlas_live_topology,http
 pilot,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/pilot
 pilot,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/pilot
 pilot,implements_contract,bodhi.pilot.v2,1.0,atlas_live_topology,https://github.com/100048777766367/pilot
-pilot,runs_workflow,Pilot Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/pilot
 quarantine,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/quarantine
 quarantine,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/quarantine
 quarantine,implements_contract,bodhi.quarantine.v2,1.0,atlas_live_topology,https://github.com/100048777766367/quarantine
-quarantine,runs_workflow,Quarantine Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/quarantine
 refinery,belongs_to_sub_ecosystem,P3_INDUSTRIAL_PIPELINE,1.0,atlas_live_topology,https://github.com/100048777766367/refinery
 refinery,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/refinery
 refinery,implements_contract,bodhi.refinery.q1,1.0,atlas_live_topology,https://github.com/100048777766367/refinery
@@ -213,11 +213,13 @@ retina-evolved,runs_workflow,retina-evolved Lifecycle,0.99,atlas_live_topology,h
 review,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/review
 review,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/review
 review,implements_contract,bodhi.review.v2,1.0,atlas_live_topology,https://github.com/100048777766367/review
+review,runs_workflow,Review Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/review
 rollback,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/rollback
 rollback,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/rollback
 seal,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/seal
 seal,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/seal
 seal,implements_contract,bodhi.seal.v2,1.0,atlas_live_topology,https://github.com/100048777766367/seal
+seal,runs_workflow,Seal Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/seal
 seed,belongs_to_sub_ecosystem,P5_SENSORY_SWARM_CORE,1.0,atlas_live_topology,https://github.com/100048777766367/seed
 seed,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/seed
 seed,implements_contract,bodhi.seed.v1,1.0,atlas_live_topology,https://github.com/100048777766367/seed
@@ -251,7 +253,6 @@ signal,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/10004
 storage,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/storage
 storage,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/storage
 storage,implements_contract,bodhi.storage.v2,1.0,atlas_live_topology,https://github.com/100048777766367/storage
-storage,runs_workflow,Storage Sovereign Vault Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/storage
 switch,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/switch
 switch,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/switch
 switch,implements_contract,bodhi.switch.v2,1.0,atlas_live_topology,https://github.com/100048777766367/switch
@@ -262,10 +263,10 @@ tactile,implements_contract,bodhi.tactile.v1,1.0,atlas_live_topology,https://git
 tactile,runs_workflow,Vòng Đời Làn Da Sinh Tồn (Tactile HA),0.99,atlas_live_topology,https://github.com/100048777766367/tactile
 tag,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/tag
 tag,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/tag
+tag,runs_workflow,Tag Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/tag
 testing,belongs_to_sub_ecosystem,P2_SOFTWARE_FACTORY,1.0,atlas_live_topology,https://github.com/100048777766367/testing
 testing,execution_mode,on_demand,1.0,atlas_live_topology,https://github.com/100048777766367/testing
 testing,implements_contract,bodhi.testing.v2,1.0,atlas_live_topology,https://github.com/100048777766367/testing
-testing,runs_workflow,Testing Lifecycle,0.99,atlas_live_topology,https://github.com/100048777766367/testing
 thalamus,belongs_to_sub_ecosystem,P5_SENSORY_SWARM_CORE,1.0,atlas_live_topology,https://github.com/100048777766367/thalamus
 thalamus,execution_mode,scheduled,1.0,atlas_live_topology,https://github.com/100048777766367/thalamus
 thalamus,runs_workflow,Vòng Đời Đồi Thị Nâng Chiều (Thalamus HA),0.99,atlas_live_topology,https://github.com/100048777766367/thalamus
@@ -445,8 +446,6 @@ Byzantine fault,is_a,Fault in a computer system that presents different symptoms
 Cheminformatics,is_a,Computational chemistry,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Cheminformatics
 Continuous integration,defined_as,Continuous integration (CI) is the practice of integrating source code changes frequently and ensuring that the integrated codebase is in a workable state,0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Continuous_integration
 Continuous integration,is_a,Software development practice,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Continuous_integration
-Distributed computing,defined_as,"Distributed computing is a field of computer science that studies distributed systems, defined as computer systems whose inter-communicating components are located on different networked computers.",0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Distributed_computing
-Distributed computing,is_a,System with multiple networked computers,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Distributed_computing
 Docker (software),defined_as,Docker is a set of products that uses operating system-level virtualization to deliver software in packages called containers,0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Docker_(software)
 Docker (software),is_a,Software for deploying containerized applications,0.99,wikipedia_rest_api,https://en.wikipedia.org/wiki/Docker_(software)
 Fine-tuning (deep learning),defined_as,"In deep learning, fine-tuning is the process of adapting a computational model trained for one task to perform a different, usually more specific, task",0.98,wikipedia_rest_api,https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)
